@@ -8,8 +8,22 @@
     <script type="module">
       import theme from './music/song.mp3?url'
       import boss from './music/boss.mp3?url'
+      import village from './music/village.mp3?url'
+      import encounter from './music/encounter.mp3?url'
+      import forest from './music/forest.mp3?url'
+      import ren from './music/ren.mp3?url'
+      import letter from './music/letter.mp3?url'
+      import together from './music/together.mp3?url'
+      import hana from './music/hana.mp3?url'
       document.getElementById('songAudio').src = theme
       document.getElementById('bossAudio').src = boss
+      document.getElementById('villageAudio').src = village
+      document.getElementById('encounterAudio').src = encounter
+      document.getElementById('forestAudio').src = forest
+      document.getElementById('renAudio').src = ren
+      document.getElementById('letterAudio').src = letter
+      document.getElementById('togetherAudio').src = together
+      document.getElementById('hanaAudio').src = hana
     </script>
     <script type="module" src="./assets/hanami.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/hanami.css">
@@ -48,6 +62,13 @@
     <div id="toast" hidden></div>
     <audio loop preload="none" id="songAudio"></audio>
     <audio loop preload="none" id="bossAudio"></audio>
+    <audio loop preload="none" id="villageAudio"></audio>
+    <audio loop preload="none" id="encounterAudio"></audio>
+    <audio loop preload="none" id="forestAudio"></audio>
+    <audio preload="none" id="renAudio"></audio>
+    <audio preload="none" id="letterAudio"></audio>
+    <audio preload="none" id="togetherAudio"></audio>
+    <audio preload="none" id="hanaAudio"></audio>
   <aside hidden>The MIT License
 
 Copyright © 2010-2023 three.js authors
